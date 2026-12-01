@@ -38,5 +38,11 @@ class Solution:
                     return False
         return True
 
+#bu dongu sayesinde herhangir iki karsilastirma arasinda yanlis sonuc cikarsa direkt return olur
+#ancak 
+    # if min(A.end, B.end) < max(A.start, B.start):
+    #         return True
+    # return False
 
-    
+#seklinde yazsaydin o zaman herhangi iki karsilastirma sonucu dogruysa direkt return aldigin 
+#icin diger karsilastirmalari kontorl etmeden return true yapmis olursun...
