@@ -4,7 +4,7 @@ class Solution:
 
         while len(stones) > 1:
             stones.sort()
-            cur = stones.pop - stones.pop
+            cur = stones.pop() - stones.pop()
 
             if cur:
                 stones.append(cur)
